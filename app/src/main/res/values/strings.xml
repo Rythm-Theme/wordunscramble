@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Word Unscramble</string>
+    <string name="play">Play</string>
+    <string name="how_to_play">How to Play</string>
+    <string name="submit">SUBMIT</string>
+    <string name="hint">HINT</string>
+    <string name="delete">DELETE</string>
+    <string name="enter_word">Enter your word</string>
+    <string name="score_label">SCORE: %1$d</string>
+    <string name="found_label">Words found</string>
+    <string name="timer_label">%1$02d s</string>
+    <string name="title">Word Unscramble</string>
+    <string name="subtitle">Unscramble the letters and find as many words as you can.</string>
+    <string name="how_to_play_text">Tap the letter tiles to build a word, enter it in the field, then press Submit. Each correct word scores one point per letter and the full word gives a bonus.</string>
+    <string name="play_again">Play Again</string>
+    <string name="game_over">Game Over</string>
+    <string name="final_score">Final Score: %1$d</string>
+    <string name="high_score">High Score: %1$d</string>
+</resources>
